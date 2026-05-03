@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+https://deano-gibson.github.io/CV/ 
 <!--
 **Deano-Gibson/Deano-Gibson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
